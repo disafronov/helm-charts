@@ -3,6 +3,16 @@ entries:
   default:
   - apiVersion: v2
     appVersion: latest
+    created: "2026-12-17T15:45:41.591784924Z"
+    description: A default Helm chart for Kubernetes
+    digest: 83e525747580ffd99d5b87dbcb4eb98ff21f58f3e0fcee715bce5138da0e9cb1
+    name: default
+    type: application
+    urls:
+    - https://github.com/disafronov/helm-charts/releases/download/default-10.5.2/default-10.5.2.tgz
+    version: 10.5.2
+  - apiVersion: v2
+    appVersion: latest
     created: "2026-09-17T00:50:57.224437611Z"
     description: A default Helm chart for Kubernetes
     digest: 5487996cfc097742ae06665060fb2c8cfd08a28ef693c0b1049d4d3a2ce8a640
@@ -579,7 +589,8 @@ entries:
       name: tempo
       repository: https://grafana.github.io/helm-charts
       version: ~1.21.1
-    description: Umbrella chart for a custom Loki, Grafana, Tempo and Mimir (Prometheus in future) stack. NOT FOR PRODUCTION!
+    description: Umbrella chart for a custom Loki, Grafana, Tempo and Mimir (Prometheus
+      in future) stack. NOT FOR PRODUCTION!
     digest: e18dd0679a4370f8d4e709d3039b20d17c6cd48fb78ed797be2728d93a289c90
     home: https://github.com/disafronov/helm-charts/tree/master/charts/lgtp
     keywords:
@@ -615,7 +626,8 @@ entries:
   - apiVersion: v2
     appVersion: latest
     created: "2025-10-29T13:31:28.960989214Z"
-    description: Installer for PGO, the open source Postgres Operator from Crunchy Data
+    description: Installer for PGO, the open source Postgres Operator from Crunchy
+      Data
     digest: 7d7e580df8c4a6a85d615a02b57581c336f04e0072861f3ec1882693e5c913b2
     name: pgo
     type: application
@@ -625,7 +637,8 @@ entries:
   - apiVersion: v2
     appVersion: 5.3.1
     created: "2023-05-04T14:11:51.224585552Z"
-    description: Installer for PGO, the open source Postgres Operator from Crunchy Data
+    description: Installer for PGO, the open source Postgres Operator from Crunchy
+      Data
     digest: 8e53f1b836b88de1fea801d44ac1a7ed73a50dfc558380325302904433232e90
     name: pgo
     type: application
@@ -694,4 +707,4 @@ entries:
     urls:
     - https://github.com/DmitriySafronov/helm-charts/releases/download/rails-app-0.0.3/rails-app-0.0.3.tgz
     version: 0.0.3
-generated: "2022-11-02T20:11:22.52766229Z"
+generated: "2026-12-17T15:45:41.592059194Z"
