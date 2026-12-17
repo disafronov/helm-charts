@@ -14,6 +14,13 @@ serviceAccount:
   # If not set and create is true, a name is generated using the fullname template
   # name: ""
 
+migration:
+  # Rendered only when migration.enabled is true. Mirrors serviceAccount:
+  # the chart creates the hook SA unless told to reuse another one.
+  serviceAccount:
+    create: true
+    # name: ""       # defaults to <fullname>-migration
+
 autoscaling: {}
   # enabled: true
   # minReplicas: 1

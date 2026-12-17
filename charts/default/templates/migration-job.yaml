@@ -33,6 +33,7 @@ spec:
   {{- end }}
   template:
     spec:
+      automountServiceAccountToken: false
       serviceAccountName: {{ include "default.migration.serviceAccountName" . }}
       {{- with .Values.imagePullSecrets }}
       imagePullSecrets:
